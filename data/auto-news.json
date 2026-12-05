@@ -1,18 +1,18 @@
 {
   "schemaVersion": "3.0.0",
   "type": "automated_headline_feed",
-  "generatedAt": "2026-12-05T16:18:46.257Z",
-  "previousControlAt": "2026-12-04T23:52:10.350Z",
+  "generatedAt": "2026-12-05T23:12:24.045Z",
+  "previousControlAt": "2026-12-05T16:18:46.257Z",
   "sourcesOk": 5,
   "sourcesTotal": 5,
-  "newCount": 31,
-  "updatedCount": 0,
+  "newCount": 12,
+  "updatedCount": 2,
   "notice": "Automatische regelgebaseerde voorselectie van nieuwsheadlines; GEEN onafhankelijke verificatie, officiële dreigingsscore of AI-analyse. Schattingen zijn geen vastgestelde gevolgen.",
   "sources": [
     {
       "name": "BBC News",
       "ok": true,
-      "items": 28
+      "items": 23
     },
     {
       "name": "The Guardian",
@@ -38,7 +38,7 @@
   "quality": {
     "verifiedReports": 0,
     "sourceFailures": 0,
-    "groupedSimilarItems": 0,
+    "groupedSimilarItems": 1,
     "assessment": "rule_based_unverified",
     "belgiumScreening": "topic_matches_not_confirmed_effects",
     "sourceAudit": "observed_rss_links_only",
@@ -2673,9 +2673,689 @@
       "sourcesOk": 5,
       "translated": 29,
       "translationPending": 0
+    },
+    {
+      "at": "2026-12-05T23:12:24.045Z",
+      "added": 12,
+      "changed": 2,
+      "total": 300,
+      "grouped": 1,
+      "dossierCounts": {
+        "wereld": 65,
+        "iran-regio": 29,
+        "vs-beleid": 32,
+        "oekraine-rusland": 71,
+        "china-taiwan": 44,
+        "israel-palestina": 46,
+        "congo": 4,
+        "soedan": 4,
+        "nato-europa": 3,
+        "korea": 1
+      },
+      "important": 0,
+      "review": 0,
+      "below": 300,
+      "sourcesOk": 5,
+      "translated": 11,
+      "translationPending": 0
     }
   ],
   "signals": [
+    {
+      "id": "RSS-644d065a005bd5eee645fb",
+      "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+      "summary": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attack New York City politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jie Cai, a restaurant chef who died after being severely beaten in a subway train on his way home from work. “His life was not cheap. Our lives are not cheap,” Susan Zhuang,…",
+      "date": "2026-12-05T22:36:01.000Z",
+      "firstSeen": "2026-12-05T23:12:24.045Z",
+      "source": "The Guardian",
+      "official": false,
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+      "topic": "conflict",
+      "region": "overig",
+      "status": "automatic_unverified",
+      "score": {
+        "military": 0,
+        "belgium": 0,
+        "novelty": 2,
+        "reliability": 1
+      },
+      "total": 3,
+      "category": "below",
+      "belowReason": "Voorlopig slechts één nieuwsbron; onafhankelijk bevestiging ontbreekt.",
+      "belgiumImpact": "Geen rechtstreekse Belgische impact vastgesteld in deze bron.",
+      "corroboratingSources": [
+        "The Guardian"
+      ],
+      "sourceEvidence": "single_news_source",
+      "method": "rule_based_screening",
+      "verified": false,
+      "belgiumAssessment": {
+        "level": "niet_vastgesteld",
+        "domains": [],
+        "explanation": "Geen concreet verband met België gevonden in titel of samenvatting.",
+        "verified": false
+      },
+      "dossier": {
+        "id": "wereld",
+        "label": "Wereldwijde ontwikkelingen"
+      },
+      "evidence": {
+        "kind": "news_report",
+        "label": "Nieuwsbericht",
+        "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
+      },
+      "lastActivity": "new",
+      "lastActivityAt": "2026-12-05T23:12:24.045Z",
+      "reviewStatus": "unverified",
+      "reviewBasis": "single_media_report",
+      "sourceAudit": {
+        "state": "single_report",
+        "sourceNames": [
+          "The Guardian"
+        ],
+        "linkedArticles": 1,
+        "publishedAt": "2026-12-05T22:36:01.000Z",
+        "firstSeenAt": "2026-12-05T23:12:24.045Z",
+        "lastChangedAt": null,
+        "verified": false,
+        "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
+      },
+      "translation": {
+        "status": "translated",
+        "engine": "argos",
+        "language": "nl",
+        "sourceHash": "524dab34af159244ba30275c",
+        "title": "Zijn leven was niet goedkoop: New York City mars eert chef gedood in de metro aanval",
+        "summary": "Lawmakers en familieleden steken Brooklyn Bridge over om gerechtigheid te eisen voor Liang Jie Cai, die stierf na de metro aanval New York City politici, gemeenschapsleiders en anderen marcheerden over de Brooklyn Bridge op zaterdag om te pleiten voor gerechtigheid voor Liang Jie Cai, een restaurant chef-kok die stierf na zwaar geslagen te zijn in een metro trein op weg naar huis van het werk. Zijn leven was niet goedkoop. Ons leven is niet goedkoop, ...",
+        "at": "2026-12-05T23:14:19.968911+00:00"
+      }
+    },
+    {
+      "id": "RSS-886c6957c15b400dc0dec0",
+      "title": "Iran says 5 tankers 'struck by explosions' in Strait of Hormuz",
+      "summary": "Tehran has kept the strategic strait largely closed for around ten months since the US and Israel launched their war. While some tankers have gotten through, the number is massively reduced from before the war.",
+      "date": "2026-12-05T22:20:00.000Z",
+      "firstSeen": "2026-12-05T23:12:24.045Z",
+      "source": "Deutsche Welle",
+      "official": false,
+      "url": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-xml-mrss",
+      "topic": "conflict",
+      "region": "midden-oosten",
+      "status": "automatic_unverified",
+      "score": {
+        "military": 1,
+        "belgium": 1,
+        "novelty": 2,
+        "reliability": 1
+      },
+      "total": 5,
+      "category": "below",
+      "belowReason": "Voorlopig slechts één nieuwsbron; onafhankelijk bevestiging ontbreekt.",
+      "belgiumImpact": "Potentieel indirecte gevolgen voor Belgische energie, handel of economie; niet bevestigd.",
+      "corroboratingSources": [
+        "Deutsche Welle"
+      ],
+      "sourceEvidence": "single_news_source",
+      "method": "rule_based_screening",
+      "verified": false,
+      "belgiumAssessment": {
+        "level": "indirect_thema",
+        "domains": [
+          {
+            "key": "energie",
+            "label": "Energie"
+          }
+        ],
+        "explanation": "Mogelijk relevant thema voor België, zonder bevestigde Belgische gevolgen.",
+        "verified": false
+      },
+      "dossier": {
+        "id": "iran-regio",
+        "label": "Iran en de regio"
+      },
+      "evidence": {
+        "kind": "statement",
+        "label": "Uitspraak of verwachting",
+        "explanation": "De kop verwijst naar een uitspraak of mogelijke ontwikkeling; dit is niet noodzakelijk een uitgevoerd besluit."
+      },
+      "lastActivity": "new",
+      "lastActivityAt": "2026-12-05T23:12:24.045Z",
+      "reviewStatus": "unverified",
+      "reviewBasis": "single_media_report",
+      "sourceAudit": {
+        "state": "single_report",
+        "sourceNames": [
+          "Deutsche Welle"
+        ],
+        "linkedArticles": 1,
+        "publishedAt": "2026-12-05T22:20:00.000Z",
+        "firstSeenAt": "2026-12-05T23:12:24.045Z",
+        "lastChangedAt": null,
+        "verified": false,
+        "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
+      },
+      "translation": {
+        "status": "translated",
+        "engine": "argos",
+        "language": "nl",
+        "sourceHash": "4935dc2437071673b051931a",
+        "title": "Iran zegt 5 tankers 'verscheurd door explosies' in de Straat van Hormuz",
+        "summary": "Teheran heeft de strategische straat grotendeels gesloten gehouden voor ongeveer tien maanden sinds de VS en Israël hun oorlog begonnen. Terwijl sommige tankschepen er doorheen zijn gekomen, wordt het aantal van voor de oorlog enorm verminderd.",
+        "at": "2026-12-05T23:14:20.515677+00:00"
+      }
+    },
+    {
+      "id": "RSS-b957c5cd42e58a3e0c5c2b",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "date": "2026-12-05T21:48:29.000Z",
+      "firstSeen": "2026-12-05T23:12:24.045Z",
+      "source": "BBC News",
+      "official": false,
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "topic": "conflict",
+      "region": "overig",
+      "status": "automatic_unverified",
+      "score": {
+        "military": 1,
+        "belgium": 0,
+        "novelty": 2,
+        "reliability": 2
+      },
+      "total": 5,
+      "category": "below",
+      "belowReason": "Geen voldoende nieuwe of concrete impact voor België.",
+      "belgiumImpact": "Geen rechtstreekse Belgische impact vastgesteld in deze bron.",
+      "corroboratingSources": [
+        "BBC News",
+        "Deutsche Welle",
+        "The Guardian"
+      ],
+      "sourceEvidence": "similar_headlines",
+      "method": "rule_based_screening",
+      "verified": false,
+      "belgiumAssessment": {
+        "level": "indirect_thema",
+        "domains": [
+          {
+            "key": "veiligheid",
+            "label": "Militaire veiligheid"
+          }
+        ],
+        "explanation": "Mogelijk relevant thema voor België, zonder bevestigde Belgische gevolgen.",
+        "verified": false
+      },
+      "dossier": {
+        "id": "wereld",
+        "label": "Wereldwijde ontwikkelingen"
+      },
+      "evidence": {
+        "kind": "news_report",
+        "label": "Nieuwsbericht",
+        "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
+      },
+      "lastActivity": "new",
+      "lastActivityAt": "2026-12-05T23:12:24.045Z",
+      "reviewStatus": "unverified",
+      "reviewBasis": "similar_headlines",
+      "sourceAudit": {
+        "state": "single_report",
+        "sourceNames": [
+          "BBC News"
+        ],
+        "linkedArticles": 1,
+        "publishedAt": "2026-12-05T21:48:29.000Z",
+        "firstSeenAt": "2026-12-05T23:12:24.045Z",
+        "lastChangedAt": null,
+        "verified": false,
+        "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
+      },
+      "translation": {
+        "status": "translated",
+        "engine": "argos",
+        "language": "nl",
+        "sourceHash": "6970c3420ec4511b994e6eb1",
+        "title": "Amerikaanse militairen executeren Fort Hood aanvaller door vuurpeloton",
+        "summary": "De executie, de eerste uitgevoerd door het Amerikaanse leger sinds 1961, was het onderwerp van een jarenlange juridische strijd.",
+        "at": "2026-12-05T23:14:20.880310+00:00"
+      }
+    },
+    {
+      "id": "RSS-22ddf15d8670f47d117294",
+      "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+      "summary": "Five Pakistanis, two Australians and one South African were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.",
+      "date": "2026-12-05T20:01:00.000Z",
+      "firstSeen": "2026-12-05T23:12:24.045Z",
+      "source": "Deutsche Welle",
+      "official": false,
+      "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-xml-mrss",
+      "topic": "conflict",
+      "region": "overig",
+      "status": "automatic_unverified",
+      "score": {
+        "military": 3,
+        "belgium": 0,
+        "novelty": 2,
+        "reliability": 1
+      },
+      "total": 6,
+      "category": "below",
+      "belowReason": "Voorlopig slechts één nieuwsbron; onafhankelijk bevestiging ontbreekt.",
+      "belgiumImpact": "Geen rechtstreekse Belgische impact vastgesteld in deze bron.",
+      "corroboratingSources": [
+        "Deutsche Welle"
+      ],
+      "sourceEvidence": "single_news_source",
+      "method": "rule_based_screening",
+      "verified": false,
+      "belgiumAssessment": {
+        "level": "niet_vastgesteld",
+        "domains": [],
+        "explanation": "Geen concreet verband met België gevonden in titel of samenvatting.",
+        "verified": false
+      },
+      "dossier": {
+        "id": "wereld",
+        "label": "Wereldwijde ontwikkelingen"
+      },
+      "evidence": {
+        "kind": "news_report",
+        "label": "Nieuwsbericht",
+        "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
+      },
+      "lastActivity": "new",
+      "lastActivityAt": "2026-12-05T23:12:24.045Z",
+      "reviewStatus": "unverified",
+      "reviewBasis": "single_media_report",
+      "sourceAudit": {
+        "state": "single_report",
+        "sourceNames": [
+          "Deutsche Welle"
+        ],
+        "linkedArticles": 1,
+        "publishedAt": "2026-12-05T20:01:00.000Z",
+        "firstSeenAt": "2026-12-05T23:12:24.045Z",
+        "lastChangedAt": null,
+        "verified": false,
+        "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
+      },
+      "translation": {
+        "status": "translated",
+        "engine": "argos",
+        "language": "nl",
+        "sourceHash": "e2d3623075af496a8662e032",
+        "title": "Pakistan: 3 buitenlanders van 8 gedood bij mijnaanval",
+        "summary": "Vijf Pakistanen, twee Australiërs en een Zuid-Afrikaan werden gedood toen militanten een mijnbouwproject in beslag namen in de provincie Balochistan. Een Pakistaanse soldaat stierf ook in een vuurgevecht toen de veiligheidsdiensten alle zeven schutters doodden.",
+        "at": "2026-12-05T23:14:21.530896+00:00"
+      }
+    },
+    {
+      "id": "RSS-4541f04c01026571a40677",
+      "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
+      "summary": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safe finally got what he wanted. After all the legal to-ing and fro-ing, after all the talk of constitutional rights and “unlawful command influence”, after the brouhaha over his aborted plan to livestream the firing squad execution around the world, the defense secreta…",
+      "date": "2026-12-05T19:32:56.000Z",
+      "firstSeen": "2026-12-05T23:12:24.045Z",
+      "source": "The Guardian",
+      "official": false,
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
+      "topic": "conflict",
+      "region": "overig",
+      "status": "automatic_unverified",
+      "score": {
+        "military": 1,
+        "belgium": 0,
+        "novelty": 2,
+        "reliability": 1
+      },
+      "total": 4,
+      "category": "below",
+      "belowReason": "Voorlopig slechts één nieuwsbron; onafhankelijk bevestiging ontbreekt.",
+      "belgiumImpact": "Geen rechtstreekse Belgische impact vastgesteld in deze bron.",
+      "corroboratingSources": [
+        "The Guardian"
+      ],
+      "sourceEvidence": "single_news_source",
+      "method": "rule_based_screening",
+      "verified": false,
+      "belgiumAssessment": {
+        "level": "indirect_thema",
+        "domains": [
+          {
+            "key": "veiligheid",
+            "label": "Militaire veiligheid"
+          }
+        ],
+        "explanation": "Mogelijk relevant thema voor België, zonder bevestigde Belgische gevolgen.",
+        "verified": false
+      },
+      "dossier": {
+        "id": "wereld",
+        "label": "Wereldwijde ontwikkelingen"
+      },
+      "evidence": {
+        "kind": "news_report",
+        "label": "Nieuwsbericht",
+        "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
+      },
+      "lastActivity": "new",
+      "lastActivityAt": "2026-12-05T23:12:24.045Z",
+      "reviewStatus": "unverified",
+      "reviewBasis": "single_media_report",
+      "sourceAudit": {
+        "state": "single_report",
+        "sourceNames": [
+          "The Guardian"
+        ],
+        "linkedArticles": 1,
+        "publishedAt": "2026-12-05T19:32:56.000Z",
+        "firstSeenAt": "2026-12-05T23:12:24.045Z",
+        "lastChangedAt": null,
+        "verified": false,
+        "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
+      },
+      "translation": {
+        "status": "translated",
+        "engine": "argos",
+        "language": "nl",
+        "sourceHash": "621c93e26c22a4ee88748886",
+        "title": "Hegseth... brutale vuur-squad spektakel echo's koude wereldbeeld van Nidal Hasan",
+        "summary": "Door zijn eigen religieuze vendetta na te streven voor een dood door vuurpeloton, heeft de zelfbenoemde minister van Oorlog terreur bevestigd en alle Amerikanen minder veilig gemaakt, eindelijk gekregen wat hij wilde. Na al de juridische to-ing en fro-ing, na al het gepraat over constitutionele rechten en ..onwettige invloed op het bevel . . . . . . . . . . . . . . . . .",
+        "at": "2026-12-05T23:14:22.815274+00:00"
+      }
+    },
+    {
+      "id": "RSS-80eaf3de582a0ed8ec9d2a",
+      "title": "US military executes Fort Hood shooter by firing squad",
+      "summary": "Nidal Hasan killed 13 people and injured over 30 more in a 2009 shooting. His execution, which he had repeatedly appealed, marked the first time the US military has carried out a death sentence in over 60 years.",
+      "date": "2026-12-05T19:26:00.000Z",
+      "firstSeen": "2026-12-05T23:12:24.045Z",
+      "source": "Deutsche Welle",
+      "official": false,
+      "url": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-xml-mrss",
+      "topic": "conflict",
+      "region": "overig",
+      "status": "automatic_unverified",
+      "score": {
+        "military": 1,
+        "belgium": 0,
+        "novelty": 2,
+        "reliability": 2
+      },
+      "total": 5,
+      "category": "below",
+      "belowReason": "Geen voldoende nieuwe of concrete impact voor België.",
+      "belgiumImpact": "Geen rechtstreekse Belgische impact vastgesteld in deze bron.",
+      "corroboratingSources": [
+        "Deutsche Welle",
+        "BBC News",
+        "The Guardian"
+      ],
+      "sourceEvidence": "similar_headlines",
+      "method": "rule_based_screening",
+      "verified": false,
+      "belgiumAssessment": {
+        "level": "indirect_thema",
+        "domains": [
+          {
+            "key": "veiligheid",
+            "label": "Militaire veiligheid"
+          }
+        ],
+        "explanation": "Mogelijk relevant thema voor België, zonder bevestigde Belgische gevolgen.",
+        "verified": false
+      },
+      "dossier": {
+        "id": "wereld",
+        "label": "Wereldwijde ontwikkelingen"
+      },
+      "evidence": {
+        "kind": "news_report",
+        "label": "Nieuwsbericht",
+        "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
+      },
+      "lastActivity": "new",
+      "lastActivityAt": "2026-12-05T23:12:24.045Z",
+      "reviewStatus": "unverified",
+      "reviewBasis": "similar_headlines",
+      "relatedCoverage": [
+        {
+          "id": "RSS-44d4211db21aa420aeb69c",
+          "source": "The Guardian",
+          "title": "US executes Fort Hood shooter by military firing squad",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+          "date": "2026-12-05T11:00:25.000Z"
+        }
+      ],
+      "sourceAudit": {
+        "state": "similar_reporting",
+        "sourceNames": [
+          "Deutsche Welle",
+          "The Guardian"
+        ],
+        "linkedArticles": 2,
+        "publishedAt": "2026-12-05T19:26:00.000Z",
+        "firstSeenAt": "2026-12-05T23:12:24.045Z",
+        "lastChangedAt": null,
+        "verified": false,
+        "explanation": "Meerdere media publiceerden vergelijkbare koppen. Onafhankelijke feitencontrole is niet vastgesteld."
+      },
+      "translation": {
+        "status": "translated",
+        "engine": "argos",
+        "language": "nl",
+        "sourceHash": "e441ba14d8c421c55d4969c0",
+        "title": "Amerikaanse militairen executeren Fort Hood schutter door vuurpeloton",
+        "summary": "Nidal Hasan heeft 13 mensen gedood en meer dan 30 gewonden bij een schietpartij in 2009. Zijn executie, waar hij herhaaldelijk in beroep ging, was de eerste keer dat het Amerikaanse leger in meer dan 60 jaar een doodvonnis heeft uitgevoerd.",
+        "at": "2026-12-05T23:14:23.427646+00:00"
+      }
+    },
+    {
+      "id": "RSS-aca18c82d4e596387d6ade",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "date": "2026-12-05T18:55:01.000Z",
+      "firstSeen": "2026-12-05T23:12:24.045Z",
+      "source": "BBC News",
+      "official": false,
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "topic": "conflict",
+      "region": "midden-oosten",
+      "status": "automatic_unverified",
+      "score": {
+        "military": 0,
+        "belgium": 0,
+        "novelty": 2,
+        "reliability": 1
+      },
+      "total": 3,
+      "category": "below",
+      "belowReason": "Voorlopig slechts één nieuwsbron; onafhankelijk bevestiging ontbreekt.",
+      "belgiumImpact": "Geen rechtstreekse Belgische impact vastgesteld in deze bron.",
+      "corroboratingSources": [
+        "BBC News"
+      ],
+      "sourceEvidence": "single_news_source",
+      "method": "rule_based_screening",
+      "verified": false,
+      "belgiumAssessment": {
+        "level": "niet_vastgesteld",
+        "domains": [],
+        "explanation": "Geen concreet verband met België gevonden in titel of samenvatting.",
+        "verified": false
+      },
+      "dossier": {
+        "id": "wereld",
+        "label": "Wereldwijde ontwikkelingen"
+      },
+      "evidence": {
+        "kind": "statement",
+        "label": "Uitspraak of verwachting",
+        "explanation": "De kop verwijst naar een uitspraak of mogelijke ontwikkeling; dit is niet noodzakelijk een uitgevoerd besluit."
+      },
+      "lastActivity": "new",
+      "lastActivityAt": "2026-12-05T23:12:24.045Z",
+      "reviewStatus": "unverified",
+      "reviewBasis": "single_media_report",
+      "sourceAudit": {
+        "state": "single_report",
+        "sourceNames": [
+          "BBC News"
+        ],
+        "linkedArticles": 1,
+        "publishedAt": "2026-12-05T18:55:01.000Z",
+        "firstSeenAt": "2026-12-05T23:12:24.045Z",
+        "lastChangedAt": null,
+        "verified": false,
+        "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
+      },
+      "translation": {
+        "status": "translated",
+        "engine": "argos",
+        "language": "nl",
+        "sourceHash": "f99b3f4faaf63a58d3eec8b0",
+        "title": "Hezbollah zegt dat het politieke beweging lanceert om zijn bestaan te verdedigen.",
+        "summary": "Het komt na dagen van protesten van Hezbollah-aanhangers, wat een aanzienlijke escalatie van politieke spanningen in Libanon markeert.",
+        "at": "2026-12-05T23:14:23.847312+00:00"
+      }
+    },
+    {
+      "id": "RSS-a0db0cdc06ba2b757818ad",
+      "title": "Yemen: Saudi coalition launches operation against Houthis",
+      "summary": "Hostilities in Yemen continue to escalate as Saudi-led forces announce operation against the Iran-backed Houthis, who in turn have threatened to target key Riyadh landmarks.",
+      "date": "2026-12-05T18:17:00.000Z",
+      "firstSeen": "2026-12-05T23:12:24.045Z",
+      "source": "Deutsche Welle",
+      "official": false,
+      "url": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-all-1573-xml-mrss",
+      "topic": "conflict",
+      "region": "midden-oosten",
+      "status": "automatic_unverified",
+      "score": {
+        "military": 0,
+        "belgium": 0,
+        "novelty": 2,
+        "reliability": 1
+      },
+      "total": 3,
+      "category": "below",
+      "belowReason": "Voorlopig slechts één nieuwsbron; onafhankelijk bevestiging ontbreekt.",
+      "belgiumImpact": "Geen rechtstreekse Belgische impact vastgesteld in deze bron.",
+      "corroboratingSources": [
+        "Deutsche Welle"
+      ],
+      "sourceEvidence": "single_news_source",
+      "method": "rule_based_screening",
+      "verified": false,
+      "belgiumAssessment": {
+        "level": "niet_vastgesteld",
+        "domains": [],
+        "explanation": "Geen concreet verband met België gevonden in titel of samenvatting.",
+        "verified": false
+      },
+      "dossier": {
+        "id": "iran-regio",
+        "label": "Iran en de regio"
+      },
+      "evidence": {
+        "kind": "news_report",
+        "label": "Nieuwsbericht",
+        "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
+      },
+      "lastActivity": "new",
+      "lastActivityAt": "2026-12-05T23:12:24.045Z",
+      "reviewStatus": "unverified",
+      "reviewBasis": "single_media_report",
+      "sourceAudit": {
+        "state": "single_report",
+        "sourceNames": [
+          "Deutsche Welle"
+        ],
+        "linkedArticles": 1,
+        "publishedAt": "2026-12-05T18:17:00.000Z",
+        "firstSeenAt": "2026-12-05T23:12:24.045Z",
+        "lastChangedAt": null,
+        "verified": false,
+        "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
+      },
+      "translation": {
+        "status": "translated",
+        "engine": "argos",
+        "language": "nl",
+        "sourceHash": "8c5ba4f8c531a5953f9c8245",
+        "title": "Jemen: Saudische coalitie lanceert operatie tegen Houthis",
+        "summary": "De vijandigheden in Jemen blijven escaleren als Saoedische troepen een operatie aankondigen tegen de door Iran gesteunde Houthi's, die op hun beurt hebben gedreigd zich op belangrijke Riyadh-gebieden te richten.",
+        "at": "2026-12-05T23:14:24.377963+00:00"
+      }
+    },
+    {
+      "id": "RSS-1a983070dd1092b7e7b9eb",
+      "title": "Trump renames California forest after film star John Wayne",
+      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "date": "2026-12-05T16:59:38.000Z",
+      "firstSeen": "2026-12-05T23:12:24.045Z",
+      "source": "BBC News",
+      "official": false,
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "topic": "trump",
+      "region": "amerika",
+      "status": "automatic_unverified",
+      "score": {
+        "military": 0,
+        "belgium": 0,
+        "novelty": 2,
+        "reliability": 1
+      },
+      "total": 3,
+      "category": "below",
+      "belowReason": "Voorlopig slechts één nieuwsbron; onafhankelijk bevestiging ontbreekt.",
+      "belgiumImpact": "Geen rechtstreekse Belgische impact vastgesteld in deze bron.",
+      "corroboratingSources": [
+        "BBC News"
+      ],
+      "sourceEvidence": "single_news_source",
+      "method": "rule_based_screening",
+      "verified": false,
+      "belgiumAssessment": {
+        "level": "niet_vastgesteld",
+        "domains": [],
+        "explanation": "Geen concreet verband met België gevonden in titel of samenvatting.",
+        "verified": false
+      },
+      "dossier": {
+        "id": "vs-beleid",
+        "label": "VS-beleid"
+      },
+      "evidence": {
+        "kind": "news_report",
+        "label": "Nieuwsbericht",
+        "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
+      },
+      "lastActivity": "new",
+      "lastActivityAt": "2026-12-05T23:12:24.045Z",
+      "reviewStatus": "unverified",
+      "reviewBasis": "single_media_report",
+      "sourceAudit": {
+        "state": "single_report",
+        "sourceNames": [
+          "BBC News"
+        ],
+        "linkedArticles": 1,
+        "publishedAt": "2026-12-05T16:59:38.000Z",
+        "firstSeenAt": "2026-12-05T23:12:24.045Z",
+        "lastChangedAt": null,
+        "verified": false,
+        "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
+      },
+      "translation": {
+        "status": "translated",
+        "engine": "argos",
+        "language": "nl",
+        "sourceHash": "a4daebdbe52a234fc6caaef1",
+        "title": "Trump hernoemt Californië bos naar filmster John Wayne",
+        "summary": "Trump's hernoeming van het San Bernardino National Forest komt nadat de naam van de acteur werd verwijderd van een nabijgelegen luchthaven.",
+        "at": "2026-12-05T23:14:24.786191+00:00"
+      }
+    },
     {
       "id": "RSS-db818bfad322944c8ae44c",
       "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
@@ -2719,8 +3399,8 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -2788,8 +3468,8 @@
         "label": "Claim of betwiste uitspraak",
         "explanation": "De berichtgeving bevat een toegeschreven of betwiste bewering. Raadpleeg de oorspronkelijke bron."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -2857,8 +3537,8 @@
         "label": "Uitspraak of verwachting",
         "explanation": "De kop verwijst naar een uitspraak of mogelijke ontwikkeling; dit is niet noodzakelijk een uitgevoerd besluit."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -2926,8 +3606,8 @@
         "label": "Uitspraak of verwachting",
         "explanation": "De kop verwijst naar een uitspraak of mogelijke ontwikkeling; dit is niet noodzakelijk een uitgevoerd besluit."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -2995,8 +3675,8 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -3064,8 +3744,8 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -3138,8 +3818,8 @@
         "label": "Uitspraak of verwachting",
         "explanation": "De kop verwijst naar een uitspraak of mogelijke ontwikkeling; dit is niet noodzakelijk een uitgevoerd besluit."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -3212,8 +3892,8 @@
         "label": "Claim of betwiste uitspraak",
         "explanation": "De berichtgeving bevat een toegeschreven of betwiste bewering. Raadpleeg de oorspronkelijke bron."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -3286,8 +3966,8 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -3360,8 +4040,8 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -3442,8 +4122,8 @@
         "label": "Uitspraak of verwachting",
         "explanation": "De kop verwijst naar een uitspraak of mogelijke ontwikkeling; dit is niet noodzakelijk een uitgevoerd besluit."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -3470,8 +4150,8 @@
     },
     {
       "id": "RSS-44d4211db21aa420aeb69c",
-      "title": "US to execute Fort Hood shooter by military firing squad",
-      "summary": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, to be put to death after bid for stay rejected by courts Army marksmen are making final preparations for the first US military firing squad in 81 years as the execution approaches of Nidal Hasan, the former major convicted of killing 13 people and wounding 32 others in a shooting spree in 2009. With no legal remedy remaining, Hasan will all but cert…",
+      "title": "US executes Fort Hood shooter by military firing squad",
+      "summary": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, put to death after bid for stay rejected by courts Nidal Hasan, the shooter who was convicted of killing 13 people and wounding 32 others, has been executed in a hail of bullets in the first US military firing squad in 81 years. Hasan went to his death – hotly pursued by the US defense secretary, Pete Hegseth – inside the same military base where he…",
       "date": "2026-12-05T11:00:25.000Z",
       "firstSeen": "2026-12-05T16:18:46.257Z",
       "source": "The Guardian",
@@ -3484,16 +4164,18 @@
         "military": 1,
         "belgium": 0,
         "novelty": 2,
-        "reliability": 1
+        "reliability": 2
       },
-      "total": 4,
+      "total": 5,
       "category": "below",
-      "belowReason": "Voorlopig slechts één nieuwsbron; onafhankelijk bevestiging ontbreekt.",
+      "belowReason": "Geen voldoende nieuwe of concrete impact voor België.",
       "belgiumImpact": "Geen rechtstreekse Belgische impact vastgesteld in deze bron.",
       "corroboratingSources": [
-        "The Guardian"
+        "The Guardian",
+        "BBC News",
+        "Deutsche Welle"
       ],
-      "sourceEvidence": "single_news_source",
+      "sourceEvidence": "similar_headlines",
       "method": "rule_based_screening",
       "verified": false,
       "belgiumAssessment": {
@@ -3516,10 +4198,10 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "updated",
+      "lastActivityAt": "2026-12-05T23:12:24.045Z",
       "reviewStatus": "unverified",
-      "reviewBasis": "single_media_report",
+      "reviewBasis": "similar_headlines",
       "sourceAudit": {
         "state": "single_report",
         "sourceNames": [
@@ -3528,18 +4210,20 @@
         "linkedArticles": 1,
         "publishedAt": "2026-12-05T11:00:25.000Z",
         "firstSeenAt": "2026-12-05T16:18:46.257Z",
-        "lastChangedAt": null,
+        "lastChangedAt": "2026-12-05T23:12:24.045Z",
         "verified": false,
         "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
       },
+      "lastChangedAt": "2026-12-05T23:12:24.045Z",
+      "duplicateOf": "RSS-80eaf3de582a0ed8ec9d2a",
       "translation": {
         "status": "translated",
         "engine": "argos",
         "language": "nl",
-        "sourceHash": "ee65e44a3b1bfbdf3fc3221c",
-        "title": "VS om Fort Hood schutter te executeren door militaire vuurpeloton",
-        "summary": "Nidal Hasan, veroordeeld voor het doden van 13 mensen in 2009 schiet spree, ter dood gebracht na een bod voor een verblijf afgewezen door rechtbanken Legerschutters maken de laatste voorbereidingen voor de eerste Amerikaanse militaire vuurpeloton in 81 jaar als de executie nadert van Nidal Hasan, de voormalige majoor veroordeeld voor het doden van 13 mensen en het verwonden van 32 anderen in een schietpartij in 2009. Hasan zal alles behalve...",
-        "at": "2026-12-05T16:20:28.822469+00:00"
+        "sourceHash": "747d2a944232d7a771cd8516",
+        "title": "VS voert Fort Hood schutter door militaire vuurpeloton",
+        "summary": "Nidal Hasan, veroordeeld voor het doden van 13 mensen in 2009 schiet spree, ter dood gebracht na een bod voor een verblijf afgewezen door rechtbanken Nidal Hasan, de schutter die werd veroordeeld voor het doden van 13 mensen en het verwonden van 32 anderen, is geëxecuteerd in een hagel van kogels in de eerste Amerikaanse militaire vuurpeloton in 81 jaar. Hasan ging naar zijn dood... door de Amerikaanse minister van defensie, Pete Hegseth...",
+        "at": "2026-12-05T23:14:25.930363+00:00"
       }
     },
     {
@@ -3585,8 +4269,8 @@
         "label": "Claim of betwiste uitspraak",
         "explanation": "De berichtgeving bevat een toegeschreven of betwiste bewering. Raadpleeg de oorspronkelijke bron."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -3655,8 +4339,8 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "similar_headlines",
       "sourceAudit": {
@@ -3724,8 +4408,8 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -3753,7 +4437,7 @@
     {
       "id": "RSS-f0a7745034d912d2b9ce65",
       "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
       "date": "2026-12-05T08:54:40.000Z",
       "firstSeen": "2026-12-05T16:18:46.257Z",
       "source": "BBC News",
@@ -3798,8 +4482,8 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "updated",
+      "lastActivityAt": "2026-12-05T23:12:24.045Z",
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -3810,18 +4494,19 @@
         "linkedArticles": 1,
         "publishedAt": "2026-12-05T08:54:40.000Z",
         "firstSeenAt": "2026-12-05T16:18:46.257Z",
-        "lastChangedAt": null,
+        "lastChangedAt": "2026-12-05T23:12:24.045Z",
         "verified": false,
         "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
       },
+      "lastChangedAt": "2026-12-05T23:12:24.045Z",
       "translation": {
         "status": "translated",
         "engine": "argos",
         "language": "nl",
-        "sourceHash": "b767958e269eb56d05d94a24",
+        "sourceHash": "79e40d9795f5eaee42f2ea04",
         "title": "Je kunt je niet voorbereiden. De Amerikanen die getuige waren van executies van het vuurpeloton",
-        "summary": "De dood van de Fort Hood aanvaller door het vuurpeloton, gepland voor zaterdag, zal de eerste militaire executie zijn sinds 1945.",
-        "at": "2026-12-05T16:20:32.195037+00:00"
+        "summary": "De dood van de Fort Hood aanvaller door vuurpeloton was het eerste militaire vuurpeloton executie sinds 1945.",
+        "at": "2026-12-05T23:14:26.368968+00:00"
       }
     },
     {
@@ -3867,8 +4552,8 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -3936,8 +4621,8 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -4006,8 +4691,8 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "similar_headlines",
       "sourceAudit": {
@@ -4075,8 +4760,8 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -4144,8 +4829,8 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -4213,8 +4898,8 @@
         "label": "Claim of betwiste uitspraak",
         "explanation": "De berichtgeving bevat een toegeschreven of betwiste bewering. Raadpleeg de oorspronkelijke bron."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -4282,8 +4967,8 @@
         "label": "Claim of betwiste uitspraak",
         "explanation": "De berichtgeving bevat een toegeschreven of betwiste bewering. Raadpleeg de oorspronkelijke bron."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -4356,8 +5041,8 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -4425,8 +5110,8 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -4494,8 +5179,8 @@
         "label": "Claim of betwiste uitspraak",
         "explanation": "De berichtgeving bevat een toegeschreven of betwiste bewering. Raadpleeg de oorspronkelijke bron."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -4568,8 +5253,8 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -4642,8 +5327,8 @@
         "label": "Nieuwsbericht",
         "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "single_media_report",
       "sourceAudit": {
@@ -6456,8 +7141,8 @@
         "label": "Officiële mededeling",
         "explanation": "Een officiële instelling publiceert dit bericht; de daarin vermelde feiten zijn niet onafhankelijk gecontroleerd."
       },
-      "lastActivity": "new",
-      "lastActivityAt": "2026-12-05T16:18:46.257Z",
+      "lastActivity": "unchanged",
+      "lastActivityAt": null,
       "reviewStatus": "unverified",
       "reviewBasis": "official_publication",
       "sourceAudit": {
@@ -23299,685 +23984,42 @@
         "summary": "De aanklagers zeggen dat de verdachte haar politieke en militaire contacten gebruikte om informatie te verstrekken over Duitse defensie en hulpleveringen aan Oekraïne. Haar arrestatie in januari veroorzaakte een diplomatieke ruzie tussen Duitsland en Rusland.",
         "at": "2026-11-26T17:43:28.493115+00:00"
       }
-    },
-    {
-      "id": "RSS-dd4c603c20bbf197ff9b21",
-      "title": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
-      "summary": "The killings are the latest from a series of near daily attacks by Israel against what it says are Hamas targets.",
-      "date": "2026-11-26T10:14:08.000Z",
-      "firstSeen": "2026-11-26T17:41:31.068Z",
-      "source": "BBC News",
-      "official": false,
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
-      "topic": "conflict",
-      "region": "midden-oosten",
-      "status": "automatic_unverified",
-      "score": {
-        "military": 3,
-        "belgium": 0,
-        "novelty": 0,
-        "reliability": 1
-      },
-      "total": 4,
-      "category": "below",
-      "belowReason": "Voorlopig slechts één nieuwsbron; onafhankelijk bevestiging ontbreekt.",
-      "belgiumImpact": "Geen rechtstreekse Belgische impact vastgesteld in deze bron.",
-      "corroboratingSources": [
-        "BBC News"
-      ],
-      "sourceEvidence": "single_news_source",
-      "method": "rule_based_screening",
-      "verified": false,
-      "belgiumAssessment": {
-        "level": "niet_vastgesteld",
-        "domains": [],
-        "explanation": "Geen concreet verband met België gevonden in titel of samenvatting.",
-        "verified": false
-      },
-      "dossier": {
-        "id": "israel-palestina",
-        "label": "Israël – Palestina"
-      },
-      "evidence": {
-        "kind": "news_report",
-        "label": "Nieuwsbericht",
-        "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
-      },
-      "lastActivity": "unchanged",
-      "lastActivityAt": null,
-      "reviewStatus": "unverified",
-      "reviewBasis": "single_media_report",
-      "sourceAudit": {
-        "state": "single_report",
-        "sourceNames": [
-          "BBC News"
-        ],
-        "linkedArticles": 1,
-        "publishedAt": "2026-11-26T10:14:08.000Z",
-        "firstSeenAt": "2026-11-26T17:41:31.068Z",
-        "lastChangedAt": null,
-        "verified": false,
-        "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
-      },
-      "translation": {
-        "status": "translated",
-        "engine": "argos",
-        "language": "nl",
-        "sourceHash": "62f3d4d0e531647d002efd48",
-        "title": "Hamas politieke ambtenaar en echtgenote van acht Palestijnen gedood in Israëlische stakingen op Gaza",
-        "summary": "De moorden zijn de laatste van een reeks bijna dagelijkse aanvallen door Israël tegen wat het zegt zijn Hamas doelen.",
-        "at": "2026-11-26T17:43:28.828109+00:00"
-      }
-    },
-    {
-      "id": "RSS-1339e65df707c6f7f206b3",
-      "title": "Israel ‘officially sanctions’ torture of Palestinian prisoners to extract confessions, report concludes",
-      "summary": "Public Committee Against Torture in Israel examined 42 complaints against Shin Bet interrogators over past decade Israel has institutionalised the use of torture to extract confessions from Palestinian prisoners, sometimes documenting abuse in official records or granting advanced approval for “special measures” in interrogation, according to a report from the Public Committee Against Torture in Israel (PCATI). This…",
-      "date": "2026-11-26T10:00:52.000Z",
-      "firstSeen": "2026-11-26T17:41:31.068Z",
-      "source": "The Guardian",
-      "official": false,
-      "url": "https://www.theguardian.com/world/2026/nov/26/israel-officially-sanctions-torture-palestinian-prisoners-confessions-report",
-      "topic": "conflict",
-      "region": "midden-oosten",
-      "status": "automatic_unverified",
-      "score": {
-        "military": 0,
-        "belgium": 0,
-        "novelty": 0,
-        "reliability": 1
-      },
-      "total": 1,
-      "category": "below",
-      "belowReason": "Voorlopig slechts één nieuwsbron; onafhankelijk bevestiging ontbreekt.",
-      "belgiumImpact": "Geen rechtstreekse Belgische impact vastgesteld in deze bron.",
-      "corroboratingSources": [
-        "The Guardian"
-      ],
-      "sourceEvidence": "single_news_source",
-      "method": "rule_based_screening",
-      "verified": false,
-      "belgiumAssessment": {
-        "level": "niet_vastgesteld",
-        "domains": [],
-        "explanation": "Geen concreet verband met België gevonden in titel of samenvatting.",
-        "verified": false
-      },
-      "dossier": {
-        "id": "israel-palestina",
-        "label": "Israël – Palestina"
-      },
-      "evidence": {
-        "kind": "claim",
-        "label": "Claim of betwiste uitspraak",
-        "explanation": "De berichtgeving bevat een toegeschreven of betwiste bewering. Raadpleeg de oorspronkelijke bron."
-      },
-      "lastActivity": "unchanged",
-      "lastActivityAt": null,
-      "reviewStatus": "unverified",
-      "reviewBasis": "single_media_report",
-      "sourceAudit": {
-        "state": "single_report",
-        "sourceNames": [
-          "The Guardian"
-        ],
-        "linkedArticles": 1,
-        "publishedAt": "2026-11-26T10:00:52.000Z",
-        "firstSeenAt": "2026-11-26T17:41:31.068Z",
-        "lastChangedAt": null,
-        "verified": false,
-        "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
-      },
-      "translation": {
-        "status": "translated",
-        "engine": "argos",
-        "language": "nl",
-        "sourceHash": "95c70d300087f6f00ee84c67",
-        "title": "Israël, officieel sancties... marteling van Palestijnse gevangenen om bekentenissen uit te pakken.",
-        "summary": "Publieke Commissie tegen foltering in Israël onderzocht 42 klachten tegen Shin Bet ondervragingen in het afgelopen decennium Israel heeft het gebruik van martelingen geïnstitutionaliseerd om bekentenissen uit Palestijnse gevangenen te halen, soms documenteren van misbruik in officiële documenten of het verlenen van geavanceerde goedkeuring voor bijzondere maatregelen in ondervraging, volgens een rapport van het Openbaar Comité tegen foltering in Israël (PCATI). Dit...",
-        "at": "2026-11-26T17:43:29.677873+00:00"
-      }
-    },
-    {
-      "id": "RSS-2d7c27316cecb127775ab3",
-      "title": "Germany: 2 arrested, suspected of plotting synagogue attack",
-      "summary": "Federal prosecutors say they have ordered the arrest of two members of a pro-Iranian group on suspicion of planning an attack on a synagogue. They were detained in the cities of Heidelberg and Cologne.",
-      "date": "2026-11-26T09:37:00.000Z",
-      "firstSeen": "2026-11-26T17:41:31.068Z",
-      "source": "Deutsche Welle",
-      "official": false,
-      "url": "https://www.dw.com/en/germany-2-arrested-suspected-of-plotting-synagogue-attack/a-80057715?maca=en-rss-en-all-1573-xml-mrss",
-      "topic": "conflict",
-      "region": "midden-oosten",
-      "status": "automatic_unverified",
-      "score": {
-        "military": 0,
-        "belgium": 0,
-        "novelty": 0,
-        "reliability": 1
-      },
-      "total": 1,
-      "category": "below",
-      "belowReason": "Voorlopig slechts één nieuwsbron; onafhankelijk bevestiging ontbreekt.",
-      "belgiumImpact": "Geen rechtstreekse Belgische impact vastgesteld in deze bron.",
-      "corroboratingSources": [
-        "Deutsche Welle"
-      ],
-      "sourceEvidence": "single_news_source",
-      "method": "rule_based_screening",
-      "verified": false,
-      "belgiumAssessment": {
-        "level": "niet_vastgesteld",
-        "domains": [],
-        "explanation": "Geen concreet verband met België gevonden in titel of samenvatting.",
-        "verified": false
-      },
-      "dossier": {
-        "id": "iran-regio",
-        "label": "Iran en de regio"
-      },
-      "evidence": {
-        "kind": "news_report",
-        "label": "Nieuwsbericht",
-        "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
-      },
-      "lastActivity": "unchanged",
-      "lastActivityAt": null,
-      "reviewStatus": "unverified",
-      "reviewBasis": "single_media_report",
-      "sourceAudit": {
-        "state": "single_report",
-        "sourceNames": [
-          "Deutsche Welle"
-        ],
-        "linkedArticles": 1,
-        "publishedAt": "2026-11-26T09:37:00.000Z",
-        "firstSeenAt": "2026-11-26T17:41:31.068Z",
-        "lastChangedAt": null,
-        "verified": false,
-        "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
-      },
-      "translation": {
-        "status": "translated",
-        "engine": "argos",
-        "language": "nl",
-        "sourceHash": "046472509df55e70f54f880c",
-        "title": "Duitsland: 2 gearresteerd, verdacht van het beramen van synagogeaanval",
-        "summary": "Federale aanklagers zeggen dat ze opdracht hebben gegeven om twee leden van een pro-Iraanse groep te arresteren op verdenking van een aanval op een synagoge. Ze werden vastgehouden in de steden Heidelberg en Keulen.",
-        "at": "2026-11-26T17:43:30.147969+00:00"
-      }
-    },
-    {
-      "id": "RSS-476c5f24ed32dfc5d92025",
-      "title": "Russia-Ukraine war extends to the Baltic and the Mediterranean",
-      "summary": "By attacking Russian vessels around the world, Ukraine is trying to increase the pressure on Russia and also sending out signals to its Western allies. What is the impact on global maritime trade?",
-      "date": "2026-11-26T09:27:00.000Z",
-      "firstSeen": "2026-11-26T17:41:31.068Z",
-      "source": "Deutsche Welle",
-      "official": false,
-      "url": "https://www.dw.com/en/russia-ukraine-war-extends-to-the-baltic-and-the-mediterranean/a-80054604?maca=en-rss-en-all-1573-xml-mrss",
-      "topic": "conflict",
-      "region": "europa",
-      "status": "automatic_unverified",
-      "score": {
-        "military": 1,
-        "belgium": 1,
-        "novelty": 0,
-        "reliability": 1
-      },
-      "total": 3,
-      "category": "below",
-      "belowReason": "Voorlopig slechts één nieuwsbron; onafhankelijk bevestiging ontbreekt.",
-      "belgiumImpact": "Potentieel indirecte gevolgen voor Belgische energie, handel of economie; niet bevestigd.",
-      "corroboratingSources": [
-        "Deutsche Welle"
-      ],
-      "sourceEvidence": "single_news_source",
-      "method": "rule_based_screening",
-      "verified": false,
-      "belgiumAssessment": {
-        "level": "indirect_thema",
-        "domains": [
-          {
-            "key": "economie",
-            "label": "Economie en handel"
-          }
-        ],
-        "explanation": "Mogelijk relevant thema voor België, zonder bevestigde Belgische gevolgen.",
-        "verified": false
-      },
-      "dossier": {
-        "id": "oekraine-rusland",
-        "label": "Rusland – Oekraïne"
-      },
-      "evidence": {
-        "kind": "news_report",
-        "label": "Nieuwsbericht",
-        "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
-      },
-      "lastActivity": "unchanged",
-      "lastActivityAt": null,
-      "reviewStatus": "unverified",
-      "reviewBasis": "single_media_report",
-      "sourceAudit": {
-        "state": "single_report",
-        "sourceNames": [
-          "Deutsche Welle"
-        ],
-        "linkedArticles": 1,
-        "publishedAt": "2026-11-26T09:27:00.000Z",
-        "firstSeenAt": "2026-11-26T17:41:31.068Z",
-        "lastChangedAt": "2026-11-27T17:25:59.154Z",
-        "verified": false,
-        "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
-      },
-      "lastChangedAt": "2026-11-27T17:25:59.154Z",
-      "translation": {
-        "status": "translated",
-        "engine": "argos",
-        "language": "nl",
-        "sourceHash": "a47e8c36bafd8cedd24c6caa",
-        "title": "De oorlog tussen Rusland en Oekraïne strekt zich uit tot de Oostzee en de Middellandse Zee",
-        "summary": "Door Russische schepen over de hele wereld aan te vallen, probeert Oekraïne de druk op Rusland te verhogen en ook signalen uit te zenden aan zijn westerse bondgenoten. Wat is de impact op de mondiale maritieme handel?",
-        "at": "2026-11-27T17:28:20.928449+00:00"
-      }
-    },
-    {
-      "id": "RSS-860f59f0886c23c442b684",
-      "title": "Russia-Ukraine war extends to Baltic, Mediterranean",
-      "summary": "By attacking Russian vessels around the world, Ukraine is trying to increase the pressure on Russia and also sending out signals to its Western allies. What is the impact on global maritime trade?",
-      "date": "2026-11-26T09:27:00.000Z",
-      "firstSeen": "2026-11-28T16:07:52.440Z",
-      "source": "Deutsche Welle",
-      "official": false,
-      "url": "https://www.dw.com/en/russia-ukraine-war-extends-to-baltic-mediterranean/a-80054604?maca=en-rss-en-all-1573-xml-mrss",
-      "topic": "conflict",
-      "region": "europa",
-      "status": "automatic_unverified",
-      "score": {
-        "military": 1,
-        "belgium": 1,
-        "novelty": 0,
-        "reliability": 1
-      },
-      "total": 3,
-      "category": "below",
-      "belowReason": "Voorlopig slechts één nieuwsbron; onafhankelijk bevestiging ontbreekt.",
-      "belgiumImpact": "Potentieel indirecte gevolgen voor Belgische energie, handel of economie; niet bevestigd.",
-      "corroboratingSources": [
-        "Deutsche Welle"
-      ],
-      "sourceEvidence": "single_news_source",
-      "method": "rule_based_screening",
-      "verified": false,
-      "belgiumAssessment": {
-        "level": "indirect_thema",
-        "domains": [
-          {
-            "key": "economie",
-            "label": "Economie en handel"
-          }
-        ],
-        "explanation": "Mogelijk relevant thema voor België, zonder bevestigde Belgische gevolgen.",
-        "verified": false
-      },
-      "dossier": {
-        "id": "oekraine-rusland",
-        "label": "Rusland – Oekraïne"
-      },
-      "evidence": {
-        "kind": "news_report",
-        "label": "Nieuwsbericht",
-        "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
-      },
-      "lastActivity": "unchanged",
-      "lastActivityAt": null,
-      "reviewStatus": "unverified",
-      "reviewBasis": "single_media_report",
-      "sourceAudit": {
-        "state": "single_report",
-        "sourceNames": [
-          "Deutsche Welle"
-        ],
-        "linkedArticles": 1,
-        "publishedAt": "2026-11-26T09:27:00.000Z",
-        "firstSeenAt": "2026-11-28T16:07:52.440Z",
-        "lastChangedAt": null,
-        "verified": false,
-        "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
-      },
-      "translation": {
-        "status": "translated",
-        "engine": "argos",
-        "language": "nl",
-        "sourceHash": "5d4163b37a3778ae59770f67",
-        "title": "Rusland-Oekraïne oorlog strekt zich uit tot de Oostzee, Middellandse Zee",
-        "summary": "Door Russische schepen over de hele wereld aan te vallen, probeert Oekraïne de druk op Rusland te verhogen en ook signalen uit te zenden naar zijn westerse bondgenoten. Wat is de impact op de mondiale maritieme handel?",
-        "at": "2026-11-28T16:09:52.968423+00:00"
-      }
-    },
-    {
-      "id": "RSS-bc869c8783b2a8448bb4c2",
-      "title": "EU leaders seek agreement on long-term budget and Ukraine at summit",
-      "summary": "EU leaders have gathered to discuss the bloc's budget for 2028 to 2034. Amid competing demands, Hungary's Magyar has said he sees \"zero chance\" of a quick deal. Italy's Meloni said it's \"light-years\" away. DW has more.",
-      "date": "2026-11-26T07:31:00.000Z",
-      "firstSeen": "2026-11-26T17:41:31.068Z",
-      "source": "Deutsche Welle",
-      "official": false,
-      "url": "https://www.dw.com/en/eu-leaders-seek-agreement-on-long-term-budget-and-ukraine-at-summit/live-80056415?maca=en-rss-en-all-1573-xml-mrss",
-      "topic": "conflict",
-      "region": "europa",
-      "status": "automatic_unverified",
-      "score": {
-        "military": 0,
-        "belgium": 1,
-        "novelty": 0,
-        "reliability": 1
-      },
-      "total": 2,
-      "category": "below",
-      "belowReason": "Voorlopig slechts één nieuwsbron; onafhankelijk bevestiging ontbreekt.",
-      "belgiumImpact": "Geen rechtstreekse Belgische impact vastgesteld in deze bron.",
-      "corroboratingSources": [
-        "Deutsche Welle"
-      ],
-      "sourceEvidence": "single_news_source",
-      "method": "rule_based_screening",
-      "verified": false,
-      "belgiumAssessment": {
-        "level": "europese_context",
-        "domains": [
-          {
-            "key": "diplomatie",
-            "label": "Diplomatie"
-          }
-        ],
-        "explanation": "Europese context genoemd. Belgische gevolgen zijn niet rechtstreeks vastgesteld.",
-        "verified": false
-      },
-      "dossier": {
-        "id": "oekraine-rusland",
-        "label": "Rusland – Oekraïne"
-      },
-      "evidence": {
-        "kind": "news_report",
-        "label": "Nieuwsbericht",
-        "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
-      },
-      "lastActivity": "unchanged",
-      "lastActivityAt": null,
-      "reviewStatus": "unverified",
-      "reviewBasis": "single_media_report",
-      "sourceAudit": {
-        "state": "single_report",
-        "sourceNames": [
-          "Deutsche Welle"
-        ],
-        "linkedArticles": 1,
-        "publishedAt": "2026-11-26T07:31:00.000Z",
-        "firstSeenAt": "2026-11-26T17:41:31.068Z",
-        "lastChangedAt": null,
-        "verified": false,
-        "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
-      },
-      "translation": {
-        "status": "translated",
-        "engine": "argos",
-        "language": "nl",
-        "sourceHash": "ee7746d781b1603e480f3517",
-        "title": "EU-leiders streven naar overeenstemming over de langetermijnbegroting en Oekraïne tijdens de top",
-        "summary": "De EU-leiders hebben zich verzameld om de begroting van het blok voor 2028-2034 te bespreken. Te midden van concurrerende eisen, Hongarije Magyar heeft gezegd dat hij ziet \"nul kans\" van een snelle deal. Italy's Meloni zei dat het \"lichte jaren\" weg is. DW heeft meer.",
-        "at": "2026-11-26T17:43:31.274315+00:00"
-      }
-    },
-    {
-      "id": "RSS-05c65400c78fcefda4d4dc",
-      "title": "DR Congo demands answers over Ugandan general's threats",
-      "summary": "Gen Kainerugaba threatened a rebel takeover of a mineral-rich area in DR Congo in controversial X posts.",
-      "date": "2026-11-26T07:24:39.000Z",
-      "firstSeen": "2026-11-26T17:41:31.068Z",
-      "source": "BBC News",
-      "official": false,
-      "url": "https://www.bbc.co.uk/news/articles/cwz0k90rgpm8o?at_medium=RSS&at_campaign=rss",
-      "topic": "conflict",
-      "region": "afrika",
-      "status": "automatic_unverified",
-      "score": {
-        "military": 0,
-        "belgium": 0,
-        "novelty": 0,
-        "reliability": 1
-      },
-      "total": 1,
-      "category": "below",
-      "belowReason": "Voorlopig slechts één nieuwsbron; onafhankelijk bevestiging ontbreekt.",
-      "belgiumImpact": "Geen rechtstreekse Belgische impact vastgesteld in deze bron.",
-      "corroboratingSources": [
-        "BBC News"
-      ],
-      "sourceEvidence": "single_news_source",
-      "method": "rule_based_screening",
-      "verified": false,
-      "belgiumAssessment": {
-        "level": "niet_vastgesteld",
-        "domains": [],
-        "explanation": "Geen concreet verband met België gevonden in titel of samenvatting.",
-        "verified": false
-      },
-      "dossier": {
-        "id": "congo",
-        "label": "Congo"
-      },
-      "evidence": {
-        "kind": "news_report",
-        "label": "Nieuwsbericht",
-        "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
-      },
-      "lastActivity": "unchanged",
-      "lastActivityAt": null,
-      "reviewStatus": "unverified",
-      "reviewBasis": "single_media_report",
-      "sourceAudit": {
-        "state": "single_report",
-        "sourceNames": [
-          "BBC News"
-        ],
-        "linkedArticles": 1,
-        "publishedAt": "2026-11-26T07:24:39.000Z",
-        "firstSeenAt": "2026-11-26T17:41:31.068Z",
-        "lastChangedAt": null,
-        "verified": false,
-        "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
-      },
-      "translation": {
-        "status": "translated",
-        "engine": "argos",
-        "language": "nl",
-        "sourceHash": "70ee08767aaf7ea100b08012",
-        "title": "DR Congo eist antwoorden op bedreigingen van de Oegandese generaal",
-        "summary": "Gen Kainerugaba bedreigde een rebelse overname van een mineraalrijk gebied in DR Congo in controversiële X-posten.",
-        "at": "2026-11-26T17:43:31.621555+00:00"
-      }
-    },
-    {
-      "id": "RSS-d256b509bbc86a957b3503",
-      "title": "Desperate appeals from women on death row in Iran after protests",
-      "summary": "Female protesters and dissidents are being sentenced to death in numbers not seen for decades, a rights group says.",
-      "date": "2026-11-26T06:01:58.000Z",
-      "firstSeen": "2026-11-26T17:41:31.068Z",
-      "source": "BBC News",
-      "official": false,
-      "url": "https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&at_campaign=rss",
-      "topic": "conflict",
-      "region": "midden-oosten",
-      "status": "automatic_unverified",
-      "score": {
-        "military": 0,
-        "belgium": 0,
-        "novelty": 0,
-        "reliability": 1
-      },
-      "total": 1,
-      "category": "below",
-      "belowReason": "Voorlopig slechts één nieuwsbron; onafhankelijk bevestiging ontbreekt.",
-      "belgiumImpact": "Geen rechtstreekse Belgische impact vastgesteld in deze bron.",
-      "corroboratingSources": [
-        "BBC News"
-      ],
-      "sourceEvidence": "single_news_source",
-      "method": "rule_based_screening",
-      "verified": false,
-      "belgiumAssessment": {
-        "level": "niet_vastgesteld",
-        "domains": [],
-        "explanation": "Geen concreet verband met België gevonden in titel of samenvatting.",
-        "verified": false
-      },
-      "dossier": {
-        "id": "iran-regio",
-        "label": "Iran en de regio"
-      },
-      "evidence": {
-        "kind": "news_report",
-        "label": "Nieuwsbericht",
-        "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
-      },
-      "lastActivity": "unchanged",
-      "lastActivityAt": null,
-      "reviewStatus": "unverified",
-      "reviewBasis": "single_media_report",
-      "sourceAudit": {
-        "state": "single_report",
-        "sourceNames": [
-          "BBC News"
-        ],
-        "linkedArticles": 1,
-        "publishedAt": "2026-11-26T06:01:58.000Z",
-        "firstSeenAt": "2026-11-26T17:41:31.068Z",
-        "lastChangedAt": null,
-        "verified": false,
-        "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
-      },
-      "translation": {
-        "status": "translated",
-        "engine": "argos",
-        "language": "nl",
-        "sourceHash": "97948b633db573b11e42ae5d",
-        "title": "Wanhopige beroepen van vrouwen in de dodencel in Iran na protesten",
-        "summary": "Vrouwelijke demonstranten en dissidenten worden ter dood veroordeeld in aantallen die tientallen jaren niet zijn gezien, zegt een rechtengroep.",
-        "at": "2026-11-26T17:43:31.947026+00:00"
-      }
-    },
-    {
-      "id": "RSS-f6131d6322af202e07336d",
-      "title": "Can Rassvet, 'Russia's Starlink' change the course of the war in Ukraine?",
-      "summary": "SpaceX's US Starlink satellite system has played a key role in countering the Russian military in Ukraine, but now a Russian counterpart is under development. What could this mean for Ukraine?",
-      "date": "2026-11-26T05:45:00.000Z",
-      "firstSeen": "2026-11-26T17:41:31.068Z",
-      "source": "Deutsche Welle",
-      "official": false,
-      "url": "https://www.dw.com/en/can-rassvet-russia-s-starlink-change-the-course-of-the-war-in-ukraine/a-80052579?maca=en-rss-en-all-1573-xml-mrss",
-      "topic": "conflict",
-      "region": "europa",
-      "status": "automatic_unverified",
-      "score": {
-        "military": 1,
-        "belgium": 0,
-        "novelty": 0,
-        "reliability": 1
-      },
-      "total": 2,
-      "category": "below",
-      "belowReason": "Voorlopig slechts één nieuwsbron; onafhankelijk bevestiging ontbreekt.",
-      "belgiumImpact": "Geen rechtstreekse Belgische impact vastgesteld in deze bron.",
-      "corroboratingSources": [
-        "Deutsche Welle"
-      ],
-      "sourceEvidence": "single_news_source",
-      "method": "rule_based_screening",
-      "verified": false,
-      "belgiumAssessment": {
-        "level": "indirect_thema",
-        "domains": [
-          {
-            "key": "veiligheid",
-            "label": "Militaire veiligheid"
-          }
-        ],
-        "explanation": "Mogelijk relevant thema voor België, zonder bevestigde Belgische gevolgen.",
-        "verified": false
-      },
-      "dossier": {
-        "id": "oekraine-rusland",
-        "label": "Rusland – Oekraïne"
-      },
-      "evidence": {
-        "kind": "news_report",
-        "label": "Nieuwsbericht",
-        "explanation": "Dit is een nieuwsbericht, geen zelfstandig geverifieerd feitenrapport."
-      },
-      "lastActivity": "unchanged",
-      "lastActivityAt": null,
-      "reviewStatus": "unverified",
-      "reviewBasis": "single_media_report",
-      "sourceAudit": {
-        "state": "single_report",
-        "sourceNames": [
-          "Deutsche Welle"
-        ],
-        "linkedArticles": 1,
-        "publishedAt": "2026-11-26T05:45:00.000Z",
-        "firstSeenAt": "2026-11-26T17:41:31.068Z",
-        "lastChangedAt": "2026-11-27T17:25:59.154Z",
-        "verified": false,
-        "explanation": "Eén bronartikel beschikbaar. Zoek verdere onafhankelijke bevestiging alvorens conclusies te trekken."
-      },
-      "lastChangedAt": "2026-11-27T17:25:59.154Z",
-      "translation": {
-        "status": "translated",
-        "engine": "argos",
-        "language": "nl",
-        "sourceHash": "45aba49f50e331086e7075aa",
-        "title": "Kan Rassvet, 'Russische Starlink' de loop van de oorlog in Oekraïne veranderen?",
-        "summary": "Het Amerikaanse Starlink-satellietsysteem van SpaceX heeft een belangrijke rol gespeeld bij de bestrijding van het Russische leger in Oekraïne, maar nu is er een Russische tegenhanger in ontwikkeling. Wat kan dit betekenen voor Oekraïne?",
-        "at": "2026-11-27T17:28:21.878131+00:00"
-      }
     }
   ],
   "translation": {
     "engine": "Argos Translate en→nl",
     "language": "nl",
-    "translatedThisRun": 29,
+    "translatedThisRun": 11,
     "pending": 0,
     "failedThisRun": 0,
     "status": "ok"
   },
   "briefing": {
-    "createdAt": "2026-12-05T16:18:46.257Z",
-    "period": "Avondcontrole",
+    "createdAt": "2026-12-05T23:12:24.045Z",
+    "period": "Ochtendcontrole",
     "kind": "headline_selection_unverified",
     "verified": false,
     "counts": {
       "important": 0,
-      "trump": 38,
-      "below": 300
+      "trump": 39,
+      "below": 299
     },
     "important": [],
     "trump": [
       "RSS-796a49dbbd7043446f0b45",
       "RSS-4148ddd94ea90e07e13591",
       "RSS-2398dd3a393c45a497e51e",
+      "RSS-1a983070dd1092b7e7b9eb",
       "RSS-f26ef4c649afd49a74bd1e",
-      "RSS-4a959801d3ea3dabe2f9bf",
-      "RSS-7a2382654dd364fff28889"
+      "RSS-4a959801d3ea3dabe2f9bf"
     ],
     "below": [
-      "RSS-db818bfad322944c8ae44c",
-      "RSS-29736c0cc5db0efa560527",
-      "RSS-872b9412e49550e1a44e51",
-      "RSS-fe5193693ac41ff764b6ef",
-      "RSS-643197cae79d1878c00b9f",
-      "RSS-bdc620cb2d2694130f6556"
+      "RSS-644d065a005bd5eee645fb",
+      "RSS-886c6957c15b400dc0dec0",
+      "RSS-b957c5cd42e58a3e0c5c2b",
+      "RSS-22ddf15d8670f47d117294",
+      "RSS-4541f04c01026571a40677",
+      "RSS-80eaf3de582a0ed8ec9d2a"
     ],
     "disclaimer": "Geselecteerde RSS-koppen. Geen onafhankelijke feitencontrole of officieel veiligheidsalarm."
   }
